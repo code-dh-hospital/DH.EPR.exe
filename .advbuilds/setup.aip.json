@@ -1,0 +1,16 @@
+{
+  "MainExe": "DH.MAIN.exe",
+  "ProductDetail": {
+    "ProductName": "DHG.Hospital EPR"
+  },
+  "AdvancedInstallerShortcut": {
+    "Name": "DHG.Hospital EPR",
+    "Target": "APPDIR\\DH.MAIN.exe",
+    "InDirectories": ["DesktopFolder", "StartMenuFolder\\DHG Pharma"],
+    "PathIcon": "Logo.ico"
+  },
+  "IconInControlPanel": {
+    "IsSetIcon": true,
+    "PathIcon": "Logo.ico"
+  }
+}
