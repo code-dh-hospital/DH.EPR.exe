@@ -6,6 +6,18 @@
 
 #
 
+## [v.4.26.1216.3]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612163-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612163-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612163-NasDHSolutions.json)</sup></sup></sub>
+- ✨: [R2.2] Đóng gói phát hành lại `DH.MAIN.exe v.4.26.1216.3` tích hợp đúng `DH.EPR.dll v.4.26.1216.1` (`f9c94bd`: `BuildLegacyUuidV3`, `BuildLegacyUuidV8Sha256`, `IsMissingUuidInfraError`) và `OTH.Common.dll v.1.26.1216.2` (`72cecb9`).
+- 🐛: Khôi phục tham chiếu `HintPath ..\dhlibraries\DH.EPR.dll` trong `DH.MAIN.csproj` (khắc phục lỗi build `#12142` `MSB9008`/`CS0234`) và lỗi race condition CI ở `v.4.26.1216.2` (`#63496`).
+- ☑: https://i.dh-his.com/hdhiswork/LOI/issues/1137
+- 📗: Cấu trúc SQL PG 9.4+ `ScriptSQL16122026.sql` (`Live Drive ID: 1eUBGww8aDq6BdAUfLOaLrcGJcGKO5jYf`) đã được phát hành chính thức. Tài liệu: [Mo-ta-loi-1137-sua-loi-gui-dong-bo-epr.md](https://github.com/dhhiswork/Mo-ta-he-thong/blob/main/DON-THUOC-QUOC-GIA/Mo-ta-loi-1137-sua-loi-gui-dong-bo-epr.md).
+- 📕: Đóng gói `DH.MAIN.exe v.4.26.1216.3` đồng bộ đầy đủ toàn bộ bản vá C# R2.
+![R2 E2E — Gửi đơn thành công (che PII 100%)](https://qbsuhafypjhbdmwkygfy.supabase.co/storage/v1/object/public/nguyenvietvinh/issues/issue-1137/202612160908-157_debug-image-epr-xfrmngoai-r2-gui-thanh-cong-pii-clean-v2.png)
+![R2 E2E — Đơn gốc đã gửi, cảnh báo XMsgBox.Warn lỗi cập nhật bán HTTP 500 (che PII 100%)](https://qbsuhafypjhbdmwkygfy.supabase.co/storage/v1/object/public/nguyenvietvinh/issues/issue-1137/202612160908-158_debug-image-epr-xfrmngoai-r2-ban-http500-pii-clean.png)
+![Kiểm chứng runtime đa DB — emr_omon (5433)](https://qbsuhafypjhbdmwkygfy.supabase.co/storage/v1/object/public/nguyenvietvinh/issues/issue-1137/202612161008-160_debug-image-epr-xfrmngoai-r2-da-db-emr-omon-pii-clean.png)
+![Kiểm chứng runtime đa DB — binh_vienydhdt_11_13_122026 (5433)](https://qbsuhafypjhbdmwkygfy.supabase.co/storage/v1/object/public/nguyenvietvinh/issues/issue-1137/202612161008-161_debug-image-epr-xfrmngoai-r2-da-db-ydhdt-pii-clean.png)
+![Cập nhật cấu trúc DB — ScriptSQL16122026.sql (Live Drive ID: 1eUBGww8aDq6BdAUfLOaLrcGJcGKO5jYf)](https://qbsuhafypjhbdmwkygfy.supabase.co/storage/v1/object/public/nguyenvietvinh/issues/issue-1137/202612161056-debug-image-epr-update-struc-scriptsql16122026.png)
+
 ## [v.4.26.1216.2]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612162-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612162-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612162-NasDHSolutions.json)</sup></sup></sub>
 - ✨: [R2] Phát hành `DH.MAIN.exe` tích hợp `DH.EPR.dll` bản vá tương thích ngược UUIDv3 (`parts.Count >= 2`) và fallback an toàn `42P01`/`42883` cho `upsertUuidState`.
 - 🐛: Khắc phục nguy cơ gửi trùng toa đa phần (`-C`/`-T`) đã gửi từ `v.4.26.1211.0` và tránh văng lỗi DB ở bước ghi `upsertUuidState` trên CSDL chưa chạy script SQL mới.
