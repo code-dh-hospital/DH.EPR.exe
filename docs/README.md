@@ -6,6 +6,14 @@
 
 #
 
+## [v.4.26.1216.1]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612161-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612161-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612161-NasDHSolutions.json)</sup></sup></sub>
+- ✨: Phát hành `DH.MAIN.exe` tích hợp `OTH.Common.dll` (`v.1.26.1216.1`, `UuidV7Helper.BuildEprToaThuocUuid`) và `DH.EPR.dll` (`v.4.26.1216.0`, chuẩn hóa `uuid_state`, đồng bộ bộ lọc `YEUCAU#1015`, tối ưu truy vấn `getDSToaThuoc`).
+- 🐛: Khắc phục lỗi văng/tắt ngang `DH.MAIN.exe` khi gửi toa thuốc EPR, mở khóa deadlock `gui_epr = 4` khi đồng bộ số lượng bán, hiển thị cảnh báo `XMsgBox.Warn` khi lỗi cập nhật bán và xử lý lỗi `42883` / `22P02` trên đa CSDL.
+- ☑: https://i.dh-his.com/hdhiswork/LOI/issues/1137
+- 📗: Dùng chung `current.uuid_state` & `current.insert_uuid_state(...)` từ `ScriptSQL09122026.sql`, không phát sinh DDL mới. Tài liệu: [Mo-ta-loi-1137-sua-loi-gui-dong-bo-epr.md](../../Mo-ta-he-thong/DON-THUOC-QUOC-GIA/Mo-ta-loi-1137-sua-loi-gui-dong-bo-epr.md).
+- 📕: Chức năng gửi toa thuốc và đồng bộ số lượng bán trên phân hệ EPR (`DH.MAIN.exe`) vận hành ổn định trên đa CSDL.
+![Đối soát Trước / Sau sửa lỗi LOI#1137 v2 (PII Redacted)](https://qbsuhafypjhbdmwkygfy.supabase.co/storage/v1/object/public/nguyenvietvinh/issues/issue-1137/202612160710-153_debug-image-epr-xfrmngoai-so-sanh-truoc-sau-v2-pii.png)
+
 ## [v.4.26.1216.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612160-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612160-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FDHMAINexe%2F42612160-NasDHSolutions.json)</sup></sup></sub>
 - ✨: Cập nhật `OTH.Common.dll` (`UuidV7Helper.BuildEprToaThuocUuid`) và `DH.EPR.dll` (chuẩn hóa `uuid_state`, đồng bộ bộ lọc `YEUCAU#1015`, tối ưu truy vấn `getDSToaThuoc`).
 - 🐛: Khắc phục lỗi văng/tắt ngang `DH.MAIN.exe` khi gửi toa thuốc EPR và lỗi `42883` / `22P02` khi đồng bộ số lượng bán.
